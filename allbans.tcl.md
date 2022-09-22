@@ -4,8 +4,6 @@ Extended version of `.bans` command to list all bans. Appends information if ban
 
 _Script requires **wilk.tcl** to be present in the same directory._
 
-### Channel commands: (none)
-
 ### Partyline commands:
 - `.allbans` - list all bans, global and from every channel
 - `.allbans b` - brief listing (flags: `P` - permanent ban, `p` - semipermanent ban, `S` - sticky, `U` - not yet used, `A` - active on chan, `G` - also global)
