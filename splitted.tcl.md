@@ -11,7 +11,7 @@ _Script requires **wilk.tcl** to be present in the same directory._
 - `.splitted` - display a list of nicks currently missing on net-splits for every channel added to userlist
 
 ### Custom flags:
-- `splitted` - script is active only on channels with this flag (enable: `.chanset #channel +splitted`, disable: `.chanset #channel -splitted`)
+- `splitted` - channel command is only active on channels with this flag (enable: `.chanset #channel +splitted`, disable: `.chanset #channel -splitted`)
 
 ### Settings:
 - `cmd_prefix` - prefix for channel command (default: "!")
