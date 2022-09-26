@@ -12,6 +12,8 @@ _Script requires **wilk.tcl** to be present in the same directory._
 
 	- `idlers(#channel)` - list of monitored handles and actions for given channel
 
+	Format: `idlers(#channel) [list [list handle idle message] ...]`
+
 	Additional info:
 	- message can contain placeholders: #NICK#, #HAND#, #CHAN#, #IDLE# (in config), #USERIDLE# (real idle)
 	- idle time is in minutes (0 - check disabled)
