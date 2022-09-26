@@ -16,6 +16,8 @@ _Script requires **wilk.tcl** to be present in the same directory._
 	- `message(#channel,nick)` - message only for this nick
 	- `message(#channel)` - default channel greeting message
 
+	Format: `message(#mychannel) [list message ...]`
+
 	Additional info:
 	- message is selected randomly from given list
 	- message can contain placeholders: #NICK#, #HAND#, #CHAN#
