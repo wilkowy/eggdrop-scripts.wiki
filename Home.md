@@ -9,6 +9,7 @@
 - [[needhelp.tcl]]
 - [[nicksuggest.tcl]]
 - [[pcc.tcl]]
+- [[rssalert.tcl]]
 - [[splitted.tcl]]
 - [[topiclock.tcl]]
 - [[topicresync.tcl]]
